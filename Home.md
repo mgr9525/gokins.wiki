@@ -1,4 +1,3 @@
-<p align="center"><img src="static/logo.jpg" width="50%"  height="50%"></p>
 
 # Goinks: *More Power*   
 构建赋能，更加强大
